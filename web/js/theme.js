@@ -14,7 +14,7 @@
   function apply(mode) {
     root.setAttribute('data-theme', mode);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', mode === 'dark' ? '#10151c' : '#123b78');
+    if (meta) meta.setAttribute('content', mode === 'dark' ? '#0a0f17' : '#123b78');
     var buttons = document.querySelectorAll('[data-theme-toggle]');
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
